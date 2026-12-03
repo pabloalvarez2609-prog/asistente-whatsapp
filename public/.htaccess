@@ -1,0 +1,2 @@
+# Solo el webhook se atiende por internet; storage/, src/ y config/ están fuera de esta carpeta.
+Options -Indexes
